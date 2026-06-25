@@ -1,6 +1,6 @@
 # SKY - Wordlist Generator Tool v1.0
 
-SKY-Wordlist Generator adalah alat berbasis CLI yang dirancang untuk membuat daftar kata (*wordlist*) secara cepat dan fleksibel menggunakan Python. Alat ini cocok untuk kebutuhan pembuatan daftar kata untuk password, username, email, path, subdomain, dan berbagai pola kata lain yang sering dipakai dalam pengujian atau simulasi.
+SKY-Wordlist Generator adalah alat berbasis CLI yang dirancang untuk membuat daftar kata (_wordlist_) secara cepat dan fleksibel menggunakan Python. Alat ini cocok untuk kebutuhan pembuatan daftar kata untuk password, username, email, path, subdomain, dan berbagai pola kata lain yang sering dipakai dalam pengujian atau simulasi.
 
 Alat ini dibuat sederhana, ringan, dan mudah dikembangkan lebih lanjut sesuai kebutuhan pengguna.
 
@@ -73,4 +73,4 @@ Alat ini dibuat untuk tujuan pembelajaran, edukasi, dan pengembangan proyek prib
 
 Terima kasih telah menggunakan alat **SKY-Wordlist Generator**. Jika proyek ini membantu, jangan lupa untuk memberikan dukungan dengan memberi bintang pada repository ini. Tetap semangat belajar dan terus berkembang! 🚀🔥
 
-*Happy Coding & Stay Safe!* 🌤️💻✨
+_Happy Coding & Stay Safe!_ 🌤️💻✨
